@@ -4,15 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="brauchen nicht zu, müssen nicht, nur, erst, kein: как сказать по-немецки, что делать не обязательно. Интерактивный гайд Stellas, уровень B1.">
-<meta property="og:title" content="Brauchen + zu или müssen: как сказать “не обязательно” · Stellas">
+<meta property="og:title" content="Brauchen + zu или müssen: как сказать “не обязательно”">
 <meta property="og:description" content="brauchen nicht zu, müssen nicht, nur, erst, kein: как сказать по-немецки, что делать не обязательно. Интерактивный гайд Stellas, уровень B1.">
 <meta name="theme-color" content="#F2EADC">
 <link rel="icon" href="../media/logo.webp">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}</style>
-<link rel="preload" href="../assets/fonts/comfortaa-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/nunito-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/comfortaa-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Comfortaa';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/comfortaa-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+<style>/* Cyrillic in headings: Nunito (Comfortaa's т/и read as Latin m/u) */
+@font-face{font-family:'Comfortaa';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/nunito-cyrillic.woff2) format('woff2');size-adjust:110%;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
 @font-face{font-family:'Comfortaa';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/comfortaa-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face{font-family:'Manrope';font-style:normal;font-weight:400 800;font-display:swap;src:url(../assets/fonts/manrope-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
 @font-face{font-family:'Manrope';font-style:normal;font-weight:400 800;font-display:swap;src:url(../assets/fonts/manrope-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
@@ -26,17 +27,23 @@
   --terra:#B0553A;--terra-d:#8E4430;--terra-l:#F3D6C7;--honey:#E9B964;--honey-l:#F6E3BC;
   --ink:#2F2A25;--mute:#625A51;--line:rgba(47,42,37,.13);
   --f-h:'Comfortaa',ui-rounded,system-ui,sans-serif;--f-b:'Manrope',system-ui,-apple-system,sans-serif;
-  --text:40rem;
+  --read:760px;
+  --fs-cap:clamp(13px,12.6px + .1vw,14px);--fs-sm:15px;--fs-body:clamp(17px,16px + .2vw,19px);
+  --fs-lead:clamp(20px,19.25px + .16vw,22px);--fs-h3:clamp(22px,19.8px + .55vw,28px);
+  --fs-h2:clamp(30px,21.4px + 2.2vw,52px);--fs-display:clamp(48px,30px + 4.6vw,96px);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
-body{background:var(--sand);color:var(--ink);font:400 17px/1.6 var(--f-b);overflow-x:clip;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+body{background:var(--sand);color:var(--ink);overflow-x:clip;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word;font-size:var(--fs-body);font-weight:400;line-height:1.6;font-family:var(--f-b)}
 img{max-width:100%;display:block;height:auto}
 ::selection{background:var(--honey-l);color:var(--ink)}
 html{accent-color:var(--sage-d);caret-color:var(--terra-d);scrollbar-color:var(--sage) var(--sand)}
 :focus-visible{outline:2px solid var(--terra-d);outline-offset:2px}
 h1,h2,h3{text-wrap:balance}
-.lede,p{text-wrap:pretty}
+p,li,.lede{text-wrap:pretty}
+h1,h2,h3,.btn,.pill,.chip,.stop,.tok,.note-h,.meta,.pc-h,.ch>b,.toggle button,.zverbs button,.qo button,.res,.fqq,.tdt,.alt,.eqm,.mean,.cnt,.track,.yt .yl,.times{-webkit-hyphens:manual;hyphens:manual}
+.nw{white-space:nowrap}
+.small,.pairs .ru,.ex span,.row .ru,.tx .r,.qx>span,.note p,.card p{max-width:68ch}
 a{color:inherit}
 button{font:inherit;color:inherit}
 [lang="de"]{-webkit-hyphens:manual;hyphens:manual}
@@ -44,17 +51,19 @@ button{font:inherit;color:inherit}
 section{padding:76px 0;position:relative}
 @media(min-width:834px){section{padding:112px 0}.wrap{padding:0 40px}}
 h1,h2,h3,h4,h5{font-family:var(--f-h);font-weight:700;letter-spacing:-.015em;line-height:1.14;margin:0;text-transform:none}
-.tt{font-size:clamp(30px,7.8vw,58px)}
-.tt.s{font-size:clamp(25px,6.2vw,42px)}
+.tt{font-size:var(--fs-h2);line-height:1.14}
+.tt.s{font-size:var(--fs-h2)}
 .tt .wd{display:inline-block}
 .hl{background:var(--sage-l);border-radius:.55em;padding:0 .28em;-webkit-box-decoration-break:clone;box-decoration-break:clone;display:inline}
 .hl.t{background:var(--terra-l)}
 .hl.h{background:var(--honey-l)}
-.lede{font-size:clamp(17px,4.4vw,20px);color:var(--mute);max-width:var(--text);margin:18px 0 0}
-p{max-width:var(--text)}
+.lede{color:var(--mute);max-width:var(--read);margin:18px 0 0;font-size:var(--fs-lead);line-height:1.4}
+p{max-width:none}
+.lede,.hook,.aph{max-width:var(--read)}
+.swc,.lazy,.rows,.zf,.todo,.flow,.quiz{max-width:var(--read)}
 .de{font-weight:700}
 .ic{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-.15em}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--cream);font:700 16px/1 var(--f-b);text-decoration:none;border:0;cursor:pointer;transition:background .15s cubic-bezier(.2,.8,.2,1),translate .15s cubic-bezier(.2,.8,.2,1),scale .09s,color .15s,box-shadow .15s;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;background:var(--ink);color:var(--cream);font:700 var(--fs-body)/1 var(--f-b);text-decoration:none;border:0;cursor:pointer;transition:background .15s cubic-bezier(.2,.8,.2,1),translate .15s cubic-bezier(.2,.8,.2,1),scale .09s,color .15s,box-shadow .15s;text-align:center}
 .btn:hover{background:var(--sage-d)}
 @media (hover:hover) and (pointer:fine){.btn:hover{translate:0 -2px}}
 .btn:active,.qo button:active:not(:disabled),.toggle button:active,.zverbs button:active,.td>button:active{translate:0 1px;scale:.985}
@@ -64,9 +73,9 @@ p{max-width:var(--text)}
 .btn.terra:hover{background:var(--terra-d)}
 .btn.cream{background:var(--cream);color:var(--ink)}
 .btn.cream:hover{background:var(--honey-l)}
-.btn.big{min-height:62px;padding:0 32px;font-size:17px}
+.btn.big{min-height:62px;padding:0 32px;font-size:var(--fs-body)}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--ink);font:700 14px/1 var(--f-b);text-decoration:none;background:transparent;transition:background .25s,color .25s;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;background:transparent;transition:background .25s,color .25s;white-space:nowrap;font-size:var(--fs-cap);font-weight:700;line-height:1;font-family:var(--f-b)}
 .pill:hover{background:var(--ink);color:var(--cream)}
 .say{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;border:0;background:var(--ink);color:var(--cream);flex:none;vertical-align:middle;cursor:pointer;transition:background .2s,scale .2s}
 .say:hover{background:var(--sage-d);scale:1.08}
@@ -82,7 +91,7 @@ p{max-width:var(--text)}
 /* topbar */
 .topbar{position:sticky;top:0;z-index:50;background:var(--sand);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 var(--f-h);transition:opacity .2s}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;transition:opacity .2s;font-size:var(--fs-body);font-weight:700;line-height:1;font-family:var(--f-h)}
 .brand:hover{opacity:.7}
 .brand img{width:32px;height:32px;border-radius:50%}
 .prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--terra);transform:scaleX(0);transform-origin:left}
@@ -91,10 +100,10 @@ p{max-width:var(--text)}
 .hero{padding:34px 0 70px;overflow:hidden}
 .hero-grid{display:grid;gap:30px;align-items:center}
 @media(min-width:834px){.hero{padding:70px 0 100px}}
-.hero h1{font-size:clamp(50px,14vw,108px);line-height:.98;letter-spacing:-.03em}
-@media(min-width:1000px){.hero-grid{grid-template-columns:1.25fr .75fr;gap:48px}.hero h1{font-size:clamp(60px,5.8vw,86px)}}
+.hero h1{letter-spacing:-.03em;font-size:var(--fs-display);line-height:1.04}
+@media(min-width:1000px){.hero-grid{grid-template-columns:1.3fr .7fr;gap:48px}}
 .hero h1 .zu{display:inline-block;background:var(--terra);color:var(--cream);border-radius:999px;padding:.04em .3em .12em;font-size:.7em;vertical-align:.1em;animation:zuIn .7s cubic-bezier(.22,1,.36,1) .24s both}
-.hero h1 .sub{display:block;font-size:.38em;color:var(--mute);letter-spacing:-.01em;margin-top:.45em}
+.hero h1 .sub{display:block;color:var(--mute);letter-spacing:-.01em;margin-top:.45em;font-size:var(--fs-h3);line-height:1.14}
 .hero h1 .w{display:inline-block;animation:wordUp .7s cubic-bezier(.22,1,.36,1) both}
 .hero h1 .w:nth-child(2){animation-delay:.12s}
 @keyframes wordUp{from{translate:0 .35em}to{translate:0 0}}
@@ -109,8 +118,8 @@ p{max-width:var(--text)}
 .meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
 .meta div{background:var(--cream);border-radius:22px;padding:14px 16px;border:1px solid var(--line);transition:translate .25s,border-color .25s}
 .meta div:hover{translate:0 -3px;border-color:var(--sage)}
-.meta small{display:flex;align-items:center;gap:7px;color:var(--mute);font-size:13px}
-.meta b{display:block;font:700 18px/1.2 var(--f-h);margin-top:4px}
+.meta small{display:flex;align-items:center;gap:7px;color:var(--mute);font-size:var(--fs-cap)}
+.meta b{display:block;margin-top:4px;font-size:var(--fs-body);font-weight:700;line-height:1.2;font-family:var(--f-b)}
 
 .art{position:relative;width:100%;max-width:440px;aspect-ratio:1;margin:0 auto;border:0;background:none;padding:0;cursor:pointer;display:block}
 .art .c1{position:absolute;inset:7%;border-radius:50%;background:var(--sand2)}
@@ -124,7 +133,7 @@ p{max-width:var(--text)}
 .clock .wave{stroke:var(--terra);stroke-width:5}
 .clock .knob{fill:var(--ink)}
 .clock .sw{fill:var(--terra-l)}
-.clock .zz text{font:700 26px var(--f-h);fill:var(--sage-d)}
+.clock .zz text{fill:var(--sage-d);font-size:var(--fs-h3);font-weight:700;font-family:var(--f-h)}
 .clock .zz{opacity:0}
 .clock .body{transform-box:fill-box;transform-origin:50% 70%}
 .art.play .body{animation:ring .11s linear .45s 14 alternate}
@@ -152,54 +161,58 @@ p{max-width:var(--text)}
 .sticker.b .pill{background:var(--sage-d);color:var(--cream);border-color:var(--sage-d)}
 .sticker.c .pill{background:var(--honey-l)}
 @keyframes stk{from{scale:.6}to{scale:1}}
-.art-cap{text-align:center;font-size:13px;color:var(--mute);margin:8px auto 0}
+.art-cap{text-align:center;color:var(--mute);margin:8px auto 0;font-size:var(--fs-cap);line-height:1.45}
 
 /* story */
 .feed{display:grid;gap:18px;margin-top:56px}
 @media(min-width:834px){.feed{grid-template-columns:repeat(3,1fr)}}
 .note{background:var(--cream);border-radius:32px;padding:16px;border:1px solid var(--line);transition:translate .3s,border-color .3s;display:flex;flex-direction:column}
 .note:hover{translate:0 -4px;border-color:var(--sage)}
-.note-h{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;margin:2px 4px 12px}
+.note-h{display:flex;align-items:center;gap:10px;margin:2px 4px 12px;font-size:var(--fs-sm);font-weight:700;line-height:1.3}
 .av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--cream);font-size:18px}
-.note-h small{display:block;font-weight:500;color:var(--mute);font-size:12.5px}
+.note-h small{display:block;color:var(--mute);font-size:var(--fs-cap);font-weight:400}
 .poster{border-radius:24px;padding:22px 18px;min-height:230px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .poster.p1{background:var(--sage-l)}
 .poster.p2{background:var(--honey-l)}
 .poster.p3{background:var(--terra-l)}
 .bubble{background:var(--cream);border-radius:22px 22px 22px 6px;padding:14px 16px;font-weight:700;line-height:1.4;max-width:290px}
-.bubble small{display:block;font-weight:500;color:var(--mute);font-size:13.5px;margin-top:8px}
+.bubble small{display:block;color:var(--mute);margin-top:8px;font-size:var(--fs-sm);font-weight:400;line-height:1.45}
 .bubble mark{background:var(--terra-l);color:var(--terra-d);border-radius:.4em;padding:0 .2em}
 .times{display:grid;gap:8px}
-.times div{display:flex;align-items:center;gap:12px;font:700 20px/1 var(--f-h)}
+.times div{display:flex;align-items:center;gap:12px;font-size:var(--fs-lead);font-weight:700;line-height:1;font-family:var(--f-b)}
 .times i{width:40px;height:40px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-style:normal;font-size:19px;color:var(--terra)}
 .times div:nth-child(n+2) i{color:var(--mute)}
-.times small{font:500 14px/1.2 var(--f-b);color:var(--mute)}
-.quote{font:700 clamp(22px,6vw,27px)/1.25 var(--f-h)}
-.quote+small{color:var(--terra-d);font-size:14px}
-.note p{margin:14px 4px 4px;font-size:15.5px;line-height:1.55}
-.hook{font:700 clamp(22px,5.6vw,34px)/1.3 var(--f-h);margin:48px 0 0;max-width:24ch}
+.times small{color:var(--mute);font-size:var(--fs-cap);font-weight:400;line-height:1.2;font-family:var(--f-b)}
+.quote{font-size:var(--fs-body);font-weight:700;line-height:1.4;font-family:var(--f-b)}
+.quote+small{color:var(--terra-d);font-size:var(--fs-sm)}
+.note p{margin:14px 4px 4px;font-size:var(--fs-sm);line-height:1.55}
+.hook{margin:48px 0 0;max-width:24ch;font-size:var(--fs-h3);font-weight:700;line-height:1.3;font-family:var(--f-h)}
 
 /* band */
 .band-wrap{overflow:hidden;padding:26px 0}
 .band{background:var(--sage-d);color:var(--cream);rotate:-2deg;margin:0 -30px}
-.track{display:flex;width:max-content;padding:14px 0;font:700 clamp(18px,4.6vw,26px)/1 var(--f-h);white-space:nowrap}
+.track{display:flex;width:max-content;padding:14px 0;white-space:nowrap;font-size:var(--fs-lead);font-weight:700;line-height:1;font-family:var(--f-b)}
 .track span{display:flex;align-items:center;gap:22px;padding-right:22px}
 .track .dot{width:12px;height:12px;border-radius:50%;background:var(--honey);display:inline-block}
 html:not(.gs) .track{animation:mq 40s linear infinite}
 @keyframes mq{to{translate:-50% 0}}
 
 /* route */
-.rt{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:20px 10px;margin-top:34px}
-.stop{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;text-align:center;font-size:14px;font-weight:700;line-height:1.25}
+.rt{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;margin-top:34px}
+.rt .stop{flex-direction:row;text-align:left;gap:12px}
+.rt .stop .dot{width:52px;height:52px;font-size:22px;flex:none}
+.rt .stop>span:last-child{display:flex;flex-direction:column;gap:3px}
+@media(min-width:700px){.rt{grid-template-columns:repeat(5,1fr);gap:26px 12px}.rt .stop{flex-direction:column;text-align:center;gap:6px}.rt .stop .dot{width:60px;height:60px;font-size:24px}.rt .stop>span:last-child{align-items:center}}
+.stop{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;text-align:center;font-size:var(--fs-cap);font-weight:700;line-height:1.25}
 .stop .dot{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:24px;color:var(--ink);transition:scale .25s,background .25s}
-.stop b{font:700 12px/1 var(--f-h);color:var(--mute)}
+.stop b{color:var(--mute);font-size:var(--fs-cap);font-weight:700;line-height:1;font-family:var(--f-b)}
 .stop:hover .dot{scale:1.1;background:var(--ink)!important;color:var(--cream)}
 
 /* switch */
 .swc{background:var(--cream);border-radius:36px;padding:22px 18px;border:1px solid var(--line);margin-top:34px}
 @media(min-width:834px){.swc{padding:36px}}
 .toggle{display:grid;grid-template-columns:1fr 1fr;background:var(--sand2);border-radius:999px;padding:5px;position:relative;max-width:480px}
-.toggle button{position:relative;z-index:1;border:0;background:none;min-height:48px;border-radius:999px;font:700 15px/1.15 var(--f-b);cursor:pointer;padding:4px 10px;transition:color .3s,background .2s;display:flex;align-items:center;justify-content:center;text-align:center}
+.toggle button{position:relative;z-index:1;border:0;background:none;min-height:48px;border-radius:999px;cursor:pointer;padding:4px 10px;transition:color .3s,background .2s;display:flex;align-items:center;justify-content:center;text-align:center;font-size:var(--fs-sm);font-weight:700;line-height:1.15;font-family:var(--f-b)}
 .toggle button:not([aria-pressed="true"]):hover{background:rgba(47,42,37,.08)}
 .toggle button[aria-pressed="true"]{color:var(--cream)}
 .toggle .knob{position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);border-radius:999px;background:var(--ink);transition:translate .5s cubic-bezier(.5,1.5,.4,1)}
@@ -207,7 +220,7 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .pairs{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px}
 .pairs li{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:16px 18px;border-radius:24px;background:var(--sand);transition:background .3s}
 .pairs li:hover{background:var(--sage-l)}
-.pairs .dv{display:grid;font:700 clamp(19px,5.2vw,28px)/1.25 var(--f-h)}
+.pairs .dv{display:grid;font-size:var(--fs-body);font-weight:700;line-height:1.4;font-family:var(--f-b)}
 .pairs .v{grid-area:1/1;transition:opacity .35s,translate .45s cubic-bezier(.3,1.4,.5,1)}
 .pairs .v.m{opacity:0;translate:0 .5em}
 .swc.is-m .v.b{opacity:0;translate:0 -.5em}
@@ -215,20 +228,20 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .v .k{color:var(--terra-d)}
 .v.m .k{color:var(--sage-d)}
 .v .z{background:var(--terra-l);color:var(--terra-d);border-radius:.4em;padding:0 .18em}
-.pairs .ru{grid-column:1/-1;display:flex;gap:8px;align-items:center;color:var(--mute);margin:0;font-size:16px}
+.pairs .ru{grid-column:1/-1;display:flex;gap:8px;align-items:center;color:var(--mute);margin:0;font-size:var(--fs-sm);line-height:1.45}
 .pairs .ru .ic{color:var(--sage-d);font-size:18px}
 .swc.flash .ru .ic{animation:seal .5s cubic-bezier(.3,1.8,.5,1)}
 @keyframes seal{40%{scale:1.5;rotate:-12deg}}
 .eq{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:24px}
-.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:var(--sand2);font-weight:700;font-size:15px;line-height:1.2}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:var(--sand2);font-size:var(--fs-sm);font-weight:700;line-height:1.2}
 .chip.s{background:var(--sage-l)}.chip.t{background:var(--terra-l)}.chip.h{background:var(--honey-l)}.chip.k{background:var(--ink);color:var(--cream)}
-.eq .op{font:700 20px/1 var(--f-h);color:var(--mute)}
-.small{font-size:15px;color:var(--mute)}
+.eq .op{color:var(--mute);font-size:var(--fs-lead);font-weight:700;line-height:1;font-family:var(--f-b)}
+.small{color:var(--mute);font-size:var(--fs-sm)}
 
 .lazy{display:grid;gap:22px;align-items:center;margin-top:30px;background:var(--sage-l);border-radius:36px;padding:24px 20px}
 @media(min-width:834px){.lazy{grid-template-columns:auto 1fr;padding:36px;gap:36px}}
 .lazy .orbi{width:120px;height:120px;border-radius:50%;background:var(--cream);display:grid;place-items:center;font-size:58px;color:var(--sage-d)}
-.lazy h3{font-size:clamp(23px,5.6vw,32px)}
+.lazy h3{font-size:var(--fs-h3)}
 .lazy p{margin:10px 0 0}
 
 /* pass */
@@ -239,13 +252,13 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .pc:hover{translate:0 -4px;border-color:var(--sage)}
 .pc-h{display:flex;align-items:center;gap:14px}
 .pc-h .o{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:26px;flex:none}
-.pc-h b{font:700 30px/1 var(--f-h)}
-.pc-h small{display:block;color:var(--mute);font-size:14px;margin-top:4px}
+.pc-h b{font-size:var(--fs-h3);font-weight:700;line-height:1;font-family:var(--f-h)}
+.pc-h small{display:block;color:var(--mute);margin-top:4px;font-size:var(--fs-sm)}
 .ex{display:flex;gap:10px;align-items:flex-start}
 .ex .say{margin-top:2px}
-.ex .de{display:block;font-size:17px;line-height:1.4}
-.ex span{display:block;color:var(--mute);font-size:15px;line-height:1.45;margin-top:3px}
-.alt{margin:0;font-size:14.5px;color:var(--sage-d);font-weight:700;background:var(--sage-l);border-radius:16px;padding:9px 12px}
+.ex .de{display:block;font-size:var(--fs-body);font-weight:700;line-height:1.4}
+.ex span{display:block;color:var(--mute);margin-top:3px;font-size:var(--fs-sm);font-weight:400;line-height:1.45}
+.alt{margin:0;color:var(--sage-d);background:var(--sage-l);border-radius:16px;padding:9px 12px;font-size:var(--fs-sm);font-weight:700}
 
 /* formula */
 .rows{display:grid;gap:14px;margin-top:34px}
@@ -253,23 +266,23 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .row:hover{border-color:var(--sage)}
 .toks{display:flex;flex-wrap:wrap;gap:8px 6px}
 .tok{display:flex;flex-direction:column;align-items:center;gap:5px}
-.tok span{display:block;padding:9px 13px;border-radius:16px;background:var(--sand);font:700 clamp(16px,4.4vw,20px)/1.1 var(--f-h)}
-.tok small{font-size:12px;color:var(--mute);line-height:1.1;text-align:center}
+.tok span{display:block;padding:9px 13px;border-radius:16px;background:var(--sand);font-size:var(--fs-lead);font-weight:700;line-height:1.1;font-family:var(--f-b)}
+.tok small{color:var(--mute);text-align:center;font-size:var(--fs-cap);line-height:1.15}
 .tok.v span{background:var(--terra-l);color:var(--terra-d)}
 .tok.p span{background:var(--sage-l);color:var(--sage-d)}
 .tok.e span{background:var(--honey-l)}
-.row .ru{margin:12px 0 0;color:var(--mute);font-size:15.5px;display:flex;gap:10px;align-items:center}
+.row .ru{margin:12px 0 0;color:var(--mute);display:flex;gap:10px;align-items:center;font-size:var(--fs-sm)}
 .zf{margin-top:22px;background:var(--cream);border-radius:36px;padding:24px 18px 22px;border:1px solid var(--line);position:relative;overflow:hidden;text-align:center}
-.zf h3{font-size:clamp(21px,5.2vw,28px)}
+.zf h3{font-size:var(--fs-h3)}
 .zstage{position:relative;height:150px;margin-top:10px}
-.zchip{position:absolute;left:50%;top:6px;width:54px;height:54px;margin-left:-27px;border-radius:50%;background:var(--terra);color:var(--cream);display:grid;place-items:center;font:700 20px/1 var(--f-h);z-index:2}
-.zword{position:absolute;left:0;right:0;bottom:10px;font:700 clamp(30px,9vw,70px)/1 var(--f-h);letter-spacing:-.02em;white-space:nowrap}
+.zchip{position:absolute;left:50%;top:6px;width:54px;height:54px;margin-left:-27px;border-radius:50%;background:var(--terra);color:var(--cream);display:grid;place-items:center;z-index:2;font-size:var(--fs-lead);font-weight:700;line-height:1;font-family:var(--f-b)}
+.zword{position:absolute;left:0;right:0;bottom:10px;letter-spacing:-.02em;white-space:nowrap;font-size:var(--fs-h2);font-weight:700;line-height:1;font-family:var(--f-b)}
 .zword .z{display:inline-block;max-width:0;overflow:hidden;vertical-align:bottom;color:var(--terra-d);transition:max-width .55s cubic-bezier(.4,1.4,.5,1)}
 .zword .z.open{max-width:1.6em}
 .zword .pre{color:var(--sage-d)}
-.zf .zsum{font:700 16px/1.3 var(--f-b);color:var(--mute);margin:4px auto 0}
+.zf .zsum{color:var(--mute);margin:4px auto 0;font-size:var(--fs-sm);font-weight:700;line-height:1.3;font-family:var(--f-b)}
 .zverbs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
-.zverbs button{border:1.5px solid var(--line);background:var(--sand);border-radius:999px;padding:9px 14px;font:700 15px/1 var(--f-b);cursor:pointer;transition:background .2s,border-color .2s}
+.zverbs button{border:1.5px solid var(--line);background:var(--sand);border-radius:999px;padding:9px 14px;cursor:pointer;transition:background .2s,border-color .2s;font-size:var(--fs-sm);font-weight:700;line-height:1;font-family:var(--f-b)}
 .zverbs button:hover{border-color:var(--ink)}
 .zverbs button[aria-pressed="true"]{background:var(--ink);color:var(--cream);border-color:var(--ink)}
 .zf .ex{justify-content:center;text-align:left;margin:18px auto 0;max-width:34rem}
@@ -278,9 +291,9 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .todo{background:var(--cream);border-radius:36px;padding:22px 16px 18px;border:1px solid var(--line);margin-top:34px;max-width:760px}
 @media(min-width:834px){.todo{padding:34px}}
 .todo-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 6px 12px}
-.todo-h h3{font-size:22px;display:flex;align-items:center;gap:10px}
+.todo-h h3{display:flex;align-items:center;gap:10px;font-size:var(--fs-h3)}
 .todo-h h3 .ic{color:var(--terra)}
-.cnt{font-weight:700;color:var(--mute);font-size:15px}
+.cnt{color:var(--mute);font-size:var(--fs-sm);font-weight:700}
 .cnt b{display:inline-grid;place-items:center;min-width:32px;height:32px;border-radius:50%;background:var(--terra);color:var(--cream);margin-left:6px;transition:background .3s}
 .todo.all .cnt b{background:var(--sage-d)}
 .todo ol{list-style:none;margin:0;padding:0}
@@ -289,9 +302,9 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .td>button:hover{background:var(--sand)}
 .box{width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;color:var(--cream);transition:background .3s,border-color .3s}
 .box .ic{scale:0;transition:scale .35s cubic-bezier(.3,1.8,.5,1);stroke-width:2.6}
-.tdt{position:relative;display:inline-block;font:700 18px/1.25 var(--f-h);transition:color .4s}
+.tdt{position:relative;display:inline-block;transition:color .4s;font-size:var(--fs-body);font-weight:700;line-height:1.25;font-family:var(--f-b)}
 .tdt::after{content:"";position:absolute;left:-3px;right:-3px;top:54%;height:3px;border-radius:3px;background:var(--terra);transform:scaleX(0);transform-origin:left center;transition:transform .55s cubic-bezier(.6,0,.3,1)}
-.td small{display:block;font-size:13.5px;color:var(--mute);font-weight:500}
+.td small{display:block;color:var(--mute);font-size:var(--fs-cap);font-weight:400}
 .td .ti{font-size:24px;color:var(--mute);transition:color .3s}
 .td.done .box{background:var(--sage-d);border-color:var(--sage-d)}
 .td.done .box .ic{scale:1}
@@ -306,9 +319,9 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .td.done .tx{grid-template-rows:1fr}
 .tx .inner{padding:2px 6px 16px 52px;display:grid;gap:6px}
 .tx .ln{display:flex;gap:10px;align-items:flex-start}
-.tx .de{font-size:16px;line-height:1.4}
-.tx .eqm{font-size:15px;color:var(--sage-d);font-weight:700}
-.tx .r{font-size:15px;color:var(--mute)}
+.tx .de{font-size:var(--fs-body);font-weight:700;line-height:1.4}
+.tx .eqm{color:var(--sage-d);font-size:var(--fs-sm);font-weight:700}
+.tx .r{color:var(--mute);font-size:var(--fs-sm)}
 .alldone{display:none;align-items:center;gap:12px;margin:10px 6px 0;padding:14px 16px;border-radius:22px;background:var(--sage-l);font-weight:700}
 .alldone .ic{font-size:24px;color:var(--sage-d)}
 .todo.all .alldone{display:flex}
@@ -324,17 +337,17 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .orb .oi{width:74px;height:74px;border-radius:50%;margin:0 auto;display:grid;place-items:center;font-size:34px;color:var(--cream)}
 .orb.ok .oi{background:var(--sage-d)}
 .orb.no .oi{background:var(--terra)}
-.orb h3{font-size:clamp(26px,6.4vw,36px);margin-top:14px}
-.orb .mean{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;background:var(--cream);font-weight:800}
+.orb h3{margin-top:14px;font-size:var(--fs-h3)}
+.orb .mean{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;background:var(--cream);font-weight:700}
 .orb .ex{justify-content:center;text-align:left;margin-top:16px}
-.ne{width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font:700 30px/1 var(--f-h);margin:0 auto}
+.ne{width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;margin:0 auto;font-size:var(--fs-h3);font-weight:700;line-height:1;font-family:var(--f-b)}
 .two{display:grid;gap:14px;margin-top:22px}
 @media(min-width:834px){.two{grid-template-columns:1fr 1fr}}
 .card{background:var(--cream);border-radius:32px;padding:22px 20px;border:1px solid var(--line);transition:translate .3s,border-color .3s}
 .card:hover{translate:0 -4px;border-color:var(--sage)}
-.card .h4{font-size:21px;display:flex;align-items:center;gap:10px}
+.card .h4{display:flex;align-items:center;gap:10px;font-size:var(--fs-h3);line-height:1.2}
 .card .h4 .ic{color:var(--terra)}
-.card p{margin:10px 0 0;font-size:16px}
+.card p{margin:10px 0 0;font-size:var(--fs-body)}
 .card .ex{margin-top:14px}
 .wr{display:grid;gap:8px;margin-top:14px}
 .wr div{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;font-weight:700}
@@ -347,21 +360,21 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 /* flow */
 .flow{margin-top:26px;background:var(--ink);color:var(--cream);border-radius:36px;padding:22px 18px}
 @media(min-width:834px){.flow{padding:34px}}
-.flow h3{font-size:21px;display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.flow h3{display:flex;align-items:center;gap:10px;margin-bottom:16px;font-size:var(--fs-h3);line-height:1.2}
 .fchip{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:18px}
-.fq{font:700 clamp(17px,4.6vw,22px)/1.25 var(--f-b);background:var(--honey-l);color:var(--ink);padding:9px 16px;border-radius:18px;display:inline-block}
-.fa{font:700 clamp(16px,4.4vw,20px)/1.25 var(--f-h);color:var(--sage);opacity:0;translate:-10px 0;transition:opacity .4s,translate .4s}
+.fq{background:var(--honey-l);color:var(--ink);padding:9px 16px;border-radius:18px;display:inline-block;font-size:var(--fs-lead);font-weight:700;line-height:1.3;font-family:var(--f-b)}
+.fa{color:var(--sage);opacity:0;translate:-10px 0;transition:opacity .4s,translate .4s;font-size:var(--fs-lead);font-weight:700;line-height:1.3;font-family:var(--f-b)}
 .fa.on{opacity:1;translate:0 0}
 .fa.akk{color:var(--terra-l)}
 .fn{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
-.fqq{border:1.5px solid rgba(251,246,238,.5);border-radius:20px;padding:11px 14px;font:600 15px/1.3 var(--f-b);display:flex;gap:10px;align-items:center;opacity:.8;transition:opacity .3s,background .3s,color .3s,scale .3s}
+.fqq{border:1.5px solid rgba(251,246,238,.5);border-radius:20px;padding:11px 14px;display:flex;gap:10px;align-items:center;opacity:.8;transition:opacity .3s,background .3s,color .3s,scale .3s;font-size:var(--fs-sm);font-weight:400;line-height:1.35;font-family:var(--f-b)}
 .fqq .ic{font-size:19px}
 .fy{display:flex;align-items:center;gap:6px;opacity:.62;transition:opacity .3s}
-.fy em{font:700 12px/1 var(--f-b);font-style:normal;display:flex;align-items:center;gap:3px}
-.res{font:700 13.5px/1.15 var(--f-h);padding:9px 12px;border-radius:16px;background:var(--sage-d);color:var(--cream);text-align:center;max-width:150px;transition:scale .4s cubic-bezier(.3,1.7,.5,1),rotate .4s}
+.fy em{font-style:normal;display:flex;align-items:center;gap:3px;font-size:var(--fs-cap);font-weight:700;line-height:1;font-family:var(--f-b)}
+.res{padding:9px 12px;border-radius:16px;background:var(--sage-d);color:var(--cream);text-align:center;max-width:150px;transition:scale .4s cubic-bezier(.3,1.7,.5,1),rotate .4s;font-size:var(--fs-cap);font-weight:700;line-height:1.2;font-family:var(--f-b)}
 .res.akk{background:var(--terra)}
 .res.mu{background:var(--honey);color:var(--ink)}
-.fno{display:flex;align-items:center;gap:8px;height:30px;padding-left:24px;font:700 12px/1 var(--f-b);opacity:.6;transition:opacity .3s}
+.fno{display:flex;align-items:center;gap:8px;height:30px;padding-left:24px;opacity:.6;transition:opacity .3s;font-size:var(--fs-cap);font-weight:700;line-height:1;font-family:var(--f-b)}
 .fno::before{content:"";width:2px;height:100%;background:currentColor;border-radius:2px}
 .fn.chk .fqq{opacity:1;scale:1.02}
 .fn.miss .fqq{opacity:.6;scale:1}
@@ -377,7 +390,7 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .boss{display:grid;gap:16px;margin-top:34px}
 @media(min-width:900px){.boss{grid-template-columns:repeat(3,1fr)}}
 .boss .card .bi{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:24px;margin-bottom:14px}
-.motto{font:700 clamp(19px,4.8vw,23px)/1.35 var(--f-h);margin-top:12px}
+.motto{margin-top:12px;font-size:var(--fs-body);font-weight:700;line-height:1.45;font-family:var(--f-b)}
 
 /* video */
 .yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:36px;background:var(--sage-d);color:var(--cream);cursor:pointer;overflow:hidden;margin-top:30px;padding:0;transition:background .3s}
@@ -385,7 +398,7 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .yt .pc2{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-62px 0 0 -46px;border-radius:50%;background:var(--cream);color:var(--terra);display:grid;place-items:center;font-size:38px;transition:scale .3s}
 .yt:hover .pc2{scale:1.1}
 .yt .pc2 .ic{fill:currentColor;translate:3px 0}
-.yt .yl{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-weight:700;font-size:15px;padding:0 16px}
+.yt .yl{position:absolute;left:0;right:0;bottom:22px;text-align:center;padding:0 16px;font-size:var(--fs-sm);font-weight:700}
 .yt .ring{position:absolute;border-radius:50%;background:rgba(251,246,238,.08)}
 .yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
@@ -395,21 +408,21 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .qbar{display:flex;gap:6px}
 .qbar i{flex:1;height:7px;border-radius:4px;background:#4a433c;transition:background .3s}
 .qbar i.ok{background:var(--sage)}.qbar i.bad{background:var(--terra)}.qbar i.cur{background:var(--cream)}
-.qn{font-size:14px;color:#cfc5b8;margin:18px 0 0}
-.qq{font:700 clamp(22px,6vw,32px)/1.3 var(--f-h);margin:10px 0 18px}
+.qn{color:#cfc5b8;margin:18px 0 0;font-size:var(--fs-cap)}
+.qq{margin:10px 0 18px;font-size:var(--fs-h3);font-weight:700;line-height:1.3;font-family:var(--f-b)}
 .qq u{text-decoration:none;display:inline-block;min-width:2.4em;border-bottom:3px solid var(--honey);text-align:center;color:var(--honey)}
 .qo{display:grid;gap:10px}
 @media(min-width:600px){.qo{grid-template-columns:repeat(3,1fr)}}
-.qo button{border:1.5px solid #5a5249;background:transparent;color:var(--cream);min-height:56px;padding:12px 14px;border-radius:999px;font:700 18px/1.15 var(--f-b);cursor:pointer;transition:translate .2s,background .2s,border-color .2s;display:flex;align-items:center;justify-content:center;text-align:center}
+.qo button{border:1.5px solid #5a5249;background:transparent;color:var(--cream);min-height:56px;padding:12px 14px;border-radius:999px;cursor:pointer;transition:translate .2s,background .2s,border-color .2s;display:flex;align-items:center;justify-content:center;text-align:center;font-size:var(--fs-body);font-weight:700;line-height:1.15;font-family:var(--f-b)}
 .qo button:hover:not(:disabled){border-color:var(--cream);translate:0 -2px}
 .qo button:disabled{cursor:default}
 .qo button.ok{background:var(--sage-d);border-color:var(--sage-d)}
 .qo button.bad{background:var(--terra);border-color:var(--terra)}
-.qx{margin-top:16px;padding:14px 16px;background:rgba(251,246,238,.07);border-radius:22px;font-size:15.5px;min-height:3.2em;display:flex;gap:10px;align-items:flex-start;max-width:none}
+.qx{margin-top:16px;padding:14px 16px;background:rgba(251,246,238,.07);border-radius:22px;min-height:3.2em;display:flex;gap:10px;align-items:flex-start;max-width:none;font-size:var(--fs-sm);line-height:1.5}
 .qx .ic{font-size:22px;color:var(--sage);margin-top:1px}
 .qx.bad .ic{color:var(--terra-l)}
 .qnext{margin-top:16px}
-.qres .score{font:700 clamp(80px,24vw,140px)/.95 var(--f-h);color:var(--honey);display:flex;align-items:center;gap:14px}
+.qres .score{color:var(--honey);display:flex;align-items:center;gap:14px;font-size:var(--fs-display);font-weight:700;line-height:1;font-family:var(--f-h)}
 .qres .score .ic{font-size:.45em}
 .conf{position:absolute;width:12px;height:12px;left:50%;top:40%;pointer-events:none;border-radius:50%}
 
@@ -420,10 +433,10 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .ch{background:var(--cream);border-radius:28px;padding:18px;border:1px solid var(--line);display:grid;grid-template-columns:46px 1fr;gap:4px 14px;align-items:start;transition:translate .3s,border-color .3s}
 .ch:hover{translate:0 -3px;border-color:var(--sage)}
 .ch .ci{grid-row:1/3;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:21px}
-.ch b{font:700 17px/1.25 var(--f-h)}
-.ch span{font-size:15.5px;line-height:1.45;color:var(--mute)}
-.ch i{font-style:normal;font-weight:800;color:var(--ink)}
-.aph{font:700 clamp(21px,5.4vw,32px)/1.35 var(--f-h);margin:46px 0 0;max-width:30ch}
+.ch>b{font-size:var(--fs-h3);font-weight:700;line-height:1.2;font-family:var(--f-h)}
+.ch span{color:var(--mute);font-size:var(--fs-sm);line-height:1.45}
+.ch i{font-style:normal;font-weight:700;color:var(--ink)}
+.aph{margin:46px 0 0;max-width:30ch;font-size:var(--fs-h3);font-weight:700;line-height:1.35;font-family:var(--f-h)}
 
 /* outro */
 .outro .panel{background:var(--sage-d);color:var(--cream);border-radius:44px;padding:44px 22px;text-align:center;position:relative;overflow:hidden}
@@ -431,81 +444,12 @@ html:not(.gs) .track{animation:mq 40s linear infinite}
 .outro .panel .moon{width:86px;height:86px;border-radius:50%;background:var(--cream);color:var(--sage-d);display:grid;place-items:center;font-size:40px;margin:0 auto 22px}
 .outro .panel h2{color:var(--cream)}
 .outro .panel .hl{background:rgba(251,246,238,.18)}
-.outro .panel p{color:#e6eadf;margin:18px auto 0}
+.outro .panel p{color:#e6eadf;margin:18px auto 0;max-width:60ch}
 .outro .cta-row{justify-content:center}
 .outro .btn.ghost{color:var(--cream);box-shadow:inset 0 0 0 1.5px var(--cream)}
 .outro .btn.ghost:hover{background:var(--cream);color:var(--ink)}
 
-/* ad */
-.plat{background:var(--cream)}
-.plat .hero-ad{background:var(--sage-d);color:var(--cream);border-radius:44px;padding:40px 22px;position:relative;overflow:hidden}
-@media(min-width:834px){.plat .hero-ad{padding:72px 60px}}
-.hero-ad .tt{color:var(--cream)}
-.hero-ad .hl{background:var(--terra)}
-.hero-ad p{color:#e6eadf}
-.hero-ad .c{position:absolute;border-radius:50%;background:rgba(251,246,238,.08)}
-.hero-ad .wrapin{position:relative}
-.story{margin-top:44px;display:grid;gap:10px;font-size:clamp(17px,4.4vw,20px)}
-.story p{margin:0}
-.pains{display:grid;gap:16px;margin-top:40px}
-@media(min-width:834px){.pains{grid-template-columns:1fr 1fr}}
-.pains>div{border-radius:36px;padding:26px 22px}
-.pains .now{background:var(--terra-l)}
-.pains .yes{background:var(--sage-l)}
-.pains h3{font-size:26px}
-.pains ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}
-.pains li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}
-.pains li .ic{font-size:22px;margin-top:1px}
-.pains .now .ic{color:var(--terra-d)}.pains .yes .ic{color:var(--sage-d)}
-.nums{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
-@media(min-width:700px){.nums{grid-template-columns:repeat(3,1fr)}}
-.num{background:var(--sand);border-radius:32px;padding:22px;text-align:center;transition:translate .3s}
-.num:hover{translate:0 -3px}
-.num b{display:block;font:700 clamp(44px,11vw,64px)/1 var(--f-h);color:var(--terra-d)}
-.num>span{display:block;margin-top:8px;color:var(--mute)}
-.num b span{display:inline}
-.screens{display:grid;gap:16px;margin-top:22px}
-@media(min-width:834px){.screens{grid-template-columns:1fr 1fr}}
-.screens figure{margin:0;background:var(--sand);border-radius:32px;padding:12px;transition:translate .3s}
-.screens figure:hover{translate:0 -4px}
-.screens img{border-radius:22px;width:100%}
-.screens figcaption{padding:12px 8px 4px;font-size:15px;color:var(--mute)}
-.screens figcaption b{display:block;color:var(--ink);font:700 17px/1.3 var(--f-h)}
-.exam{display:grid;gap:22px;margin-top:56px;background:var(--honey-l);border-radius:40px;padding:30px 22px}
-@media(min-width:834px){.exam{grid-template-columns:1fr 1fr;padding:44px;align-items:center}}
-.exam .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.exam dl{margin:0;display:grid;gap:10px}
-.exam dl div{background:var(--cream);border-radius:20px;padding:12px 16px;display:grid;gap:4px;transition:translate .25s}
-@media(min-width:520px){.exam dl div{grid-template-columns:8.5rem 1fr;gap:12px;align-items:center}}
-.exam dl div:hover{translate:4px 0}
-.exam dt{font-weight:800;display:flex;align-items:center;gap:8px}
-.exam dd{margin:0;color:var(--mute);font-size:15px}
-.revs{display:grid;gap:12px;margin-top:22px;align-items:start}
-@media(min-width:834px){.revs{grid-template-columns:1fr 1fr}}
-.revs img{border-radius:24px;width:100%;transition:translate .3s}
-.revs img:hover{translate:0 -3px}
-.prices{display:grid;gap:16px;margin-top:26px}
-@media(min-width:900px){.prices{grid-template-columns:repeat(3,1fr);align-items:stretch}}
-.price{background:var(--sand);border-radius:36px;padding:26px 22px;display:flex;flex-direction:column;gap:12px;position:relative;transition:translate .3s}
-.price:hover{translate:0 -4px}
-.price.best{background:var(--ink);color:var(--cream)}
-.price h3{font-size:26px}
-.price .amount{font:700 46px/1 var(--f-h)}
-.price .amount s{font-size:.45em;opacity:.6;margin-left:6px}
-.price ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:15.5px}
-.price li{display:flex;gap:10px;align-items:flex-start}
-.price li .ic{color:var(--sage-d);margin-top:3px}
-.price.best li .ic{color:var(--sage)}
-.price .btn{margin-top:auto}
-.price.best .btn{background:var(--terra)}
-.price.best .btn:hover{background:var(--terra-d)}
-.flag{position:absolute;top:-14px;right:22px;background:var(--honey);color:var(--ink);border-radius:999px;padding:7px 14px;font-weight:800;font-size:13px}
-.fine{font-size:14.5px;color:var(--mute);margin-top:22px}
-.fine a{font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--terra);transition:color .2s}
-.fine a:hover{color:var(--terra)}
-.final{margin-top:72px}
-
-footer{padding:34px 0 44px;color:var(--mute);font-size:14px}
+footer{padding:34px 0 44px;color:var(--mute);font-size:var(--fs-cap)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media (prefers-reduced-motion: reduce){
@@ -587,8 +531,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1><span class="w" lang="de">brauchen</span> <span class="zu" lang="de">zu</span><span class="sub">или <span lang="de">müssen nicht</span>?</span></h1>
-        <p class="lede">Как сказать по-немецки “делать не обязательно” и “достаточно одного”. Два способа, один смысл. И будильник, который можно выключить.</p>
+        <h1><span class="w" lang="de">brauchen</span> <span class="zu" lang="de">zu</span> <span class="sub">или <span lang="de">müssen nicht</span>?</span></h1>
+        <p class="lede">Как&nbsp;сказать <span class="nw">по-немецки</span> “делать не&nbsp;обязательно” и&nbsp;“достаточно одного”. Два способа, один смысл. И&nbsp;будильник, который можно выключить.</p>
         <div class="meta">
           <div><small><svg class="ic"><use href="#i-blocks"/></svg>Раздел</small><b>Модальные</b></div>
           <div><small><svg class="ic"><use href="#i-cap"/></svg>Уровень</small><b>B1</b></div>
@@ -623,7 +567,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <span class="sticker b"><span class="pill" lang="de">= müssen nicht</span></span>
           <span class="sticker c"><span class="pill" lang="de">Samstag</span></span>
         </button>
-        <p class="art-cap">Нажми на будильник. Он прозвенит и выключится. Вставать не обязательно.</p>
+        <p class="art-cap">Нажми на&nbsp;будильник. Он&nbsp;прозвенит и&nbsp;выключится. Вставать не&nbsp;обязательно.</p>
       </div>
     </div>
 
@@ -631,9 +575,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <article class="note">
         <div class="note-h"><span class="av" style="background:var(--sage-d)"><svg class="ic"><use href="#i-key"/></svg></span><div>Herr Huber<small>Hausmeister, пятница, 21:40</small></div></div>
         <div class="poster p1">
-          <div class="bubble" lang="de">Morgen kommt der Techniker. Er hat einen Schlüssel. Sie <mark>brauchen nicht</mark> da <mark>zu</mark> sein.<small lang="ru">Завтра придёт техник. У него есть ключ. Вам не нужно быть дома.</small></div>
+          <div class="bubble" lang="de">Morgen kommt der Techniker. Er hat einen Schlüssel. Sie <mark>brauchen nicht</mark> da <mark>zu</mark> sein.<small lang="ru">Завтра придёт техник. У&nbsp;него есть ключ. Вам не&nbsp;нужно быть дома.</small></div>
         </div>
-        <p>У меня была общага в Клагенфурте. В общаге был Hausmeister. Hausmeister звали Herr Huber. В пятницу вечером Herr Huber пишет в общий чат.</p>
+        <p>У&nbsp;меня была общага в&nbsp;Клагенфурте. В&nbsp;общаге был Hausmeister. Hausmeister звали Herr Huber. В&nbsp;пятницу вечером Herr Huber пишет в&nbsp;общий чат.</p>
       </article>
       <article class="note">
         <div class="note-h"><span class="av" style="background:var(--terra)"><svg class="ic"><use href="#i-alarm"/></svg></span><div>Я<small>суббота, весь день</small></div></div>
@@ -642,21 +586,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
             <div><i><svg class="ic"><use href="#i-alarm"/></svg></i>07:00 <small>подъём</small></div>
             <div><i><svg class="ic"><use href="#i-coffee"/></svg></i>09:00 <small>жду</small></div>
             <div><i><svg class="ic"><use href="#i-sofa"/></svg></i>12:00 <small>жду</small></div>
-            <div><i><svg class="ic"><use href="#i-door"/></svg></i>15:00 <small>звонок в дверь</small></div>
+            <div><i><svg class="ic"><use href="#i-door"/></svg></i>15:00 <small>звонок в&nbsp;дверь</small></div>
           </div>
         </div>
-        <p>Читаю. Вижу brauchen. Brauchen значит нужно. Нужно быть дома. Ставлю будильник на семь. В семь встаю. Встаю и сажусь. Сажусь ждать техника. В субботу.</p>
+        <p>Читаю. Вижу brauchen. Brauchen значит нужно. Нужно быть дома. Ставлю будильник на&nbsp;семь. В&nbsp;семь встаю. Встаю и&nbsp;сажусь. Сажусь ждать техника. В&nbsp;субботу.</p>
       </article>
       <article class="note">
         <div class="note-h"><span class="av" style="background:var(--ink)"><svg class="ic"><use href="#i-person"/></svg></span><div>Техник<small>суббота, 15:00</small></div></div>
         <div class="poster p3">
-          <p class="quote" lang="de" style="margin:0">Sie hätten nicht zu warten brauchen.</p>
-          <small>Вам не нужно было ждать.</small>
+          <p class="quote" lang="de" style="margin:0">Sie hätten nicht zu&nbsp;warten brauchen.</p>
+          <small>Вам не&nbsp;нужно было ждать.</small>
         </div>
-        <p>Техник открывает своим ключом. Видит меня на диване. Говорит, Sie hätten nicht zu warten brauchen. Говорю, я с семи жду. Говорит, вот именно. Выходной я провёл, ожидая мужика, который просил меня не ждать.</p>
+        <p>Техник открывает своим ключом. Видит меня на&nbsp;диване. Говорит, Sie hätten nicht zu&nbsp;warten brauchen. Говорю, я&nbsp;с&nbsp;семи жду. Говорит, вот именно. Выходной я&nbsp;провёл, ожидая мужика, который просил меня не&nbsp;ждать.</p>
       </article>
     </div>
-    <p class="hook rv">Потратил субботу. Расскажу, чтобы вы свою не тратили.</p>
+    <p class="hook rv">Потратил субботу. Расскажу, чтобы вы&nbsp;свою не&nbsp;тратили.</p>
   </div>
 </section>
 
@@ -668,18 +612,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- ROUTE -->
 <section class="route" id="route">
   <div class="wrap">
-    <h2 class="tt s"><span class="hl h">Десять остановок</span> до выходного</h2>
+    <h2 class="tt s"><span class="hl h">Десять остановок</span> до&nbsp;выходного</h2>
     <nav class="rt" aria-label="Разделы">
-      <a class="stop" href="#core"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-switch"/></svg></span><b>01</b>Переключатель</a>
-      <a class="stop" href="#lazy"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-sofa"/></svg></span><b>02</b>Лентяй</a>
-      <a class="stop" href="#pass"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-ticket"/></svg></span><b>03</b>Пропуска</a>
-      <a class="stop" href="#formula"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-blocks"/></svg></span><b>04</b>Порядок слов</a>
-      <a class="stop" href="#todo"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-list"/></svg></span><b>05</b>Список дел</a>
-      <a class="stop" href="#trap"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-alert"/></svg></span><b>06</b>Подстава</a>
-      <a class="stop" href="#boss"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-crown"/></svg></span><b>07</b>Босс-уровень</a>
-      <a class="stop" href="#video"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-play"/></svg></span><b>08</b>Видео</a>
-      <a class="stop" href="#quiz"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-trophy"/></svg></span><b>09</b>Тест</a>
-      <a class="stop" href="#cheat"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-cards"/></svg></span><b>10</b>Шпаргалка</a>
+      <a class="stop" href="#core"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-switch"/></svg></span><span><b>01</b>Переключатель</span></a>
+      <a class="stop" href="#lazy"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-sofa"/></svg></span><span><b>02</b>Лентяй</span></a>
+      <a class="stop" href="#pass"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-ticket"/></svg></span><span><b>03</b>Пропуска</span></a>
+      <a class="stop" href="#formula"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-blocks"/></svg></span><span><b>04</b>Порядок слов</span></a>
+      <a class="stop" href="#todo"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-list"/></svg></span><span><b>05</b>Список дел</span></a>
+      <a class="stop" href="#trap"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-alert"/></svg></span><span><b>06</b>Подстава</span></a>
+      <a class="stop" href="#boss"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-crown"/></svg></span><span><b>07</b>Босс-уровень</span></a>
+      <a class="stop" href="#video"><span class="dot" style="background:var(--honey-l)"><svg class="ic"><use href="#i-play"/></svg></span><span><b>08</b>Видео</span></a>
+      <a class="stop" href="#quiz"><span class="dot" style="background:var(--terra-l)"><svg class="ic"><use href="#i-trophy"/></svg></span><span><b>09</b>Тест</span></a>
+      <a class="stop" href="#cheat"><span class="dot" style="background:var(--sage-l)"><svg class="ic"><use href="#i-cards"/></svg></span><span><b>10</b>Шпаргалка</span></a>
     </nav>
   </div>
 </section>
@@ -687,8 +631,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- CORE: SWITCH -->
 <section id="core">
   <div class="wrap">
-    <h2 class="tt"><span lang="de">brauchen nicht zu</span> и <span lang="de">müssen nicht</span> значат <span class="hl">одно и то же</span></h2>
-    <p class="lede rv">Оба говорят: делать не обязательно. Хочешь, делай. Не хочешь, лежи на диване. Переключи и смотри, что меняется.</p>
+    <h2 class="tt"><span lang="de">brauchen nicht zu</span> и <span lang="de">müssen nicht</span> значат <span class="hl">одно и&nbsp;то же</span></h2>
+    <p class="lede rv">Оба говорят: делать не&nbsp;обязательно. Хочешь, делай. Не&nbsp;хочешь, лежи на&nbsp;диване. Переключи и&nbsp;смотри, что&nbsp;меняется.</p>
     <div class="swc rv" id="swc">
       <div class="toggle" role="group" aria-label="Выбери конструкцию">
         <span class="knob" aria-hidden="true"></span>
@@ -699,17 +643,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <li>
           <div class="dv" lang="de"><span class="v b">Du <b class="k">brauchst</b> nicht <b class="z">zu</b> warten.</span><span class="v m">Du <b class="k">musst</b> nicht warten.</span></div>
           <button class="say" data-b="Du brauchst nicht zu warten." data-m="Du musst nicht warten." data-say="Du brauchst nicht zu warten." aria-label="Послушать"><svg><use href="#spk"/></svg></button>
-          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Тебе не нужно ждать. (Привет, Herr Huber.)</p>
+          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Тебе не&nbsp;нужно ждать. (Привет, Herr Huber.)</p>
         </li>
         <li>
           <div class="dv" lang="de"><span class="v b">Ich <b class="k">brauche</b> heute nicht <b class="z">zu</b> arbeiten.</span><span class="v m">Ich <b class="k">muss</b> heute nicht arbeiten.</span></div>
           <button class="say" data-b="Ich brauche heute nicht zu arbeiten." data-m="Ich muss heute nicht arbeiten." data-say="Ich brauche heute nicht zu arbeiten." aria-label="Послушать"><svg><use href="#spk"/></svg></button>
-          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Мне сегодня не нужно работать. (Лучшая фраза недели.)</p>
+          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Мне сегодня не&nbsp;нужно работать. (Лучшая фраза недели.)</p>
         </li>
         <li>
           <div class="dv" lang="de"><span class="v b">Du <b class="k">brauchst</b> nur <b class="z">zu</b> fragen.</span><span class="v m">Du <b class="k">musst</b> nur fragen.</span></div>
           <button class="say" data-b="Du brauchst nur zu fragen." data-m="Du musst nur fragen." data-say="Du brauchst nur zu fragen." aria-label="Послушать"><svg><use href="#spk"/></svg></button>
-          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Тебе нужно только спросить. (Спросил бы я Huber, был бы выходной.)</p>
+          <p class="ru"><svg class="ic"><use href="#i-lock"/></svg>Тебе нужно только спросить. (Спросил бы я&nbsp;Huber, был бы выходной.)</p>
         </li>
       </ul>
       <div class="eq" lang="de">
@@ -717,15 +661,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <span class="op">=</span>
         <span class="chip k">müssen</span><span class="op">+</span><span class="chip s">nicht · kein · nur · erst</span><span class="op">+</span><span class="chip">Infinitiv</span>
       </div>
-      <p class="small" style="margin:14px 0 0">Меняется глагол. Уходит zu. Смысл стоит на месте. Как я в ту субботу.</p>
+      <p class="small" style="margin:14px 0 0">Меняется глагол. Уходит zu. Смысл стоит на&nbsp;месте. Как&nbsp;я&nbsp;в&nbsp;ту субботу.</p>
     </div>
 
     <div class="lazy rv" id="lazy">
       <div class="orbi"><svg class="ic"><use href="#i-sofa"/></svg></div>
       <div>
-        <h3>Brauchen это лентяй на диване.</h3>
-        <p>Один он значит “нужно что-то”. <b lang="de">Ich brauche Urlaub.</b> Мне нужен отпуск. (Всегда нужен.)</p>
-        <p>С <b lang="de">zu</b> и инфинитивом он встаёт с дивана только по пропуску. Пропусков четыре. Без пропуска лежит.</p>
+        <h3>Brauchen это лентяй на&nbsp;диване.</h3>
+        <p>Один он&nbsp;значит “нужно что-то”. <b lang="de">Ich brauche Urlaub.</b> Мне нужен отпуск. (Всегда нужен.)</p>
+        <p>С <b lang="de">zu</b> и&nbsp;инфинитивом он&nbsp;встаёт с&nbsp;дивана только по&nbsp;пропуску. Пропусков четыре. Без&nbsp;пропуска лежит.</p>
       </div>
     </div>
   </div>
@@ -734,39 +678,39 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- PASS -->
 <section id="pass">
   <div class="wrap">
-    <h2 class="tt">У brauchen четыре пропуска: <span class="hl t" lang="de">nicht, kein, nur, erst</span></h2>
-    <p class="lede rv">Без них brauchen + zu не работает. Совсем. Фразу Ich brauche zu arbeiten немец не скажет. Скажет Ich muss arbeiten.</p>
+    <h2 class="tt">У&nbsp;brauchen четыре пропуска: <span class="hl t" lang="de">nicht, kein, nur, erst</span></h2>
+    <p class="lede rv">Без&nbsp;них brauchen + zu&nbsp;не&nbsp;работает. Совсем. Фразу Ich brauche zu&nbsp;arbeiten немец не&nbsp;скажет. Скажет Ich muss arbeiten.</p>
     <div class="pass">
       <div class="pc rv">
         <div class="pc-h"><span class="o" style="background:var(--sage-l)"><svg class="ic"><use href="#i-nicht"/></svg></span><div><b lang="de">nicht</b><small>не</small></div></div>
-        <div class="ex"><button class="say" data-say="Du brauchst heute nicht zu kochen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst heute nicht zu kochen.</b><span>Тебе сегодня не нужно готовить. (Доставка уже едет.)</span></div></div>
+        <div class="ex"><button class="say" data-say="Du brauchst heute nicht zu kochen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst heute nicht zu&nbsp;kochen.</b><span>Тебе сегодня не&nbsp;нужно готовить. (Доставка уже едет.)</span></div></div>
         <p class="alt" lang="de">= Du musst heute nicht kochen.</p>
       </div>
       <div class="pc rv">
-        <div class="pc-h"><span class="o" style="background:var(--honey-l)"><svg class="ic"><use href="#i-kein"/></svg></span><div><b lang="de">kein</b><small>никакой, ни одного</small></div></div>
-        <div class="ex"><button class="say" data-say="Sie brauchen keinen Termin zu machen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Sie brauchen keinen Termin zu machen.</b><span>Вам не нужно записываться. (В Австрии бывает и такое. Редко. Наслаждайся.)</span></div></div>
+        <div class="pc-h"><span class="o" style="background:var(--honey-l)"><svg class="ic"><use href="#i-kein"/></svg></span><div><b lang="de">kein</b><small>никакой, ни&nbsp;одного</small></div></div>
+        <div class="ex"><button class="say" data-say="Sie brauchen keinen Termin zu machen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Sie brauchen keinen Termin zu&nbsp;machen.</b><span>Вам не&nbsp;нужно записываться. (В&nbsp;Австрии бывает и&nbsp;такое. Редко. Наслаждайся.)</span></div></div>
         <p class="alt" lang="de">= Sie müssen keinen Termin machen.</p>
       </div>
       <div class="pc rv">
         <div class="pc-h"><span class="o" style="background:var(--terra-l)"><svg class="ic"><use href="#i-nur"/></svg></span><div><b lang="de">nur</b><small>только, достаточно</small></div></div>
-        <div class="ex"><button class="say" data-say="Du brauchst nur auf den Knopf zu drücken." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst nur auf den Knopf zu drücken.</b><span>Тебе нужно только нажать на кнопку. (Кофемашина сделает остальное.)</span></div></div>
+        <div class="ex"><button class="say" data-say="Du brauchst nur auf den Knopf zu drücken." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst nur auf den Knopf zu&nbsp;drücken.</b><span>Тебе нужно только нажать на&nbsp;кнопку. (Кофемашина сделает остальное.)</span></div></div>
         <p class="alt" lang="de">= Du musst nur auf den Knopf drücken.</p>
       </div>
       <div class="pc rv">
-        <div class="pc-h"><span class="o" style="background:var(--sage-l)"><svg class="ic"><use href="#i-hourglass"/></svg></span><div><b lang="de">erst</b><small>не раньше, только в</small></div></div>
-        <div class="ex"><button class="say" data-say="Wir brauchen erst um zehn aufzustehen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Wir brauchen erst um zehn aufzustehen.</b><span>Нам вставать только в десять. (Раньше десяти в выходной встают только техники.)</span></div></div>
-        <p class="alt" lang="de">= Wir müssen erst um zehn aufstehen.</p>
+        <div class="pc-h"><span class="o" style="background:var(--sage-l)"><svg class="ic"><use href="#i-hourglass"/></svg></span><div><b lang="de">erst</b><small>не&nbsp;раньше, только в</small></div></div>
+        <div class="ex"><button class="say" data-say="Wir brauchen erst um zehn aufzustehen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Wir brauchen erst um&nbsp;zehn aufzustehen.</b><span>Нам вставать только в&nbsp;десять. (Раньше десяти в&nbsp;выходной встают только техники.)</span></div></div>
+        <p class="alt" lang="de">= Wir müssen erst um&nbsp;zehn aufstehen.</p>
       </div>
     </div>
-    <p class="small rv" style="margin-top:20px">Фишка с kein: <b lang="de">nicht + einen Termin</b> немцы склеивают в <b lang="de">keinen Termin</b>. Поэтому пропуск kein отдельный.</p>
+    <p class="small rv" style="margin-top:20px">Фишка с&nbsp;kein: <b lang="de">nicht + einen Termin</b> немцы склеивают в <b lang="de">keinen Termin</b>. Поэтому пропуск kein отдельный.</p>
   </div>
 </section>
 
 <!-- FORMULA -->
 <section id="formula">
   <div class="wrap">
-    <h2 class="tt"><span class="hl h">zu</span> едет в самый конец предложения</h2>
-    <p class="lede rv">brauchen стоит на втором месте. Пропуск посередине. zu с инфинитивом в конце. Как müssen, только с прицепом.</p>
+    <h2 class="tt"><span class="hl h">zu</span> едет в&nbsp;самый конец предложения</h2>
+    <p class="lede rv">brauchen стоит на&nbsp;втором месте. Пропуск посередине. zu&nbsp;с&nbsp;инфинитивом в&nbsp;конце. Как&nbsp;müssen, только с&nbsp;прицепом.</p>
     <div class="rows">
       <div class="row rv">
         <div class="toks stg" lang="de">
@@ -774,9 +718,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="tok v"><span>brauchst</span><small>2 место</small></div>
           <div class="tok"><span>heute</span><small>когда</small></div>
           <div class="tok p"><span>nicht</span><small>пропуск</small></div>
-          <div class="tok e"><span>zu kochen.</span><small>конец</small></div>
+          <div class="tok e"><span>zu&nbsp;kochen.</span><small>конец</small></div>
         </div>
-        <p class="ru"><button class="say" data-say="Du brauchst heute nicht zu kochen." aria-label="Послушать"><svg><use href="#spk"/></svg></button>Тебе сегодня не нужно готовить.</p>
+        <p class="ru"><button class="say" data-say="Du brauchst heute nicht zu kochen." aria-label="Послушать"><svg><use href="#spk"/></svg></button>Тебе сегодня не&nbsp;нужно готовить.</p>
       </div>
       <div class="row rv">
         <div class="toks stg" lang="de">
@@ -784,9 +728,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="tok v"><span>braucht</span><small>2 место</small></div>
           <div class="tok"><span>die Tür</span><small>что</small></div>
           <div class="tok p"><span>nicht</span><small>пропуск</small></div>
-          <div class="tok e"><span>abzuschließen.</span><small>zu внутри</small></div>
+          <div class="tok e"><span>abzuschließen.</span><small>zu&nbsp;внутри</small></div>
         </div>
-        <p class="ru"><button class="say" data-say="Er braucht die Tür nicht abzuschließen." aria-label="Послушать"><svg><use href="#spk"/></svg></button>Ему не нужно запирать дверь. (Она закрывается сама.)</p>
+        <p class="ru"><button class="say" data-say="Er braucht die Tür nicht abzuschließen." aria-label="Послушать"><svg><use href="#spk"/></svg></button>Ему не&nbsp;нужно запирать дверь. (Она закрывается сама.)</p>
       </div>
       <div class="row rv">
         <div class="toks stg" lang="de">
@@ -794,22 +738,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="tok"><span>ich</span><small>кто</small></div>
           <div class="tok"><span>morgen</span><small>когда</small></div>
           <div class="tok p"><span>nicht</span><small>пропуск</small></div>
-          <div class="tok e"><span>zu arbeiten</span><small>zu + инфинитив</small></div>
-          <div class="tok v"><span>brauche.</span><small>в придаточном в конец</small></div>
+          <div class="tok e"><span>zu&nbsp;arbeiten</span><small>zu + инфинитив</small></div>
+          <div class="tok v"><span>brauche.</span><small>в&nbsp;придаточном в&nbsp;конец</small></div>
         </div>
-        <p class="ru"><button class="say" data-say="Ich bin gut gelaunt, weil ich morgen nicht zu arbeiten brauche." aria-label="Послушать"><svg><use href="#spk"/></svg></button>…потому что завтра мне не нужно работать.</p>
+        <p class="ru"><button class="say" data-say="Ich bin gut gelaunt, weil ich morgen nicht zu arbeiten brauche." aria-label="Послушать"><svg><use href="#spk"/></svg></button>…потому что&nbsp;завтра мне не&nbsp;нужно работать.</p>
       </div>
     </div>
 
     <div class="zf rv" id="zf">
-      <h3>Глагол с приставкой? zu залезает внутрь.</h3>
+      <h3>Глагол с&nbsp;приставкой? zu&nbsp;залезает внутрь.</h3>
       <div class="zstage" aria-hidden="true">
         <span class="zchip" id="zchip" lang="de">zu</span>
         <div class="zword" id="zword" lang="de"><span class="pre">an</span><span class="z open">zu</span><span class="stem">rufen</span></div>
       </div>
       <p class="zsum" id="zsum" lang="de">an + zu + rufen = anzurufen</p>
       <div class="zverbs" id="zverbs" lang="de"></div>
-      <div class="ex"><button class="say" id="zsay" data-say="Du brauchst mich nicht anzurufen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" id="zde" lang="de">Du brauchst mich nicht anzurufen.</b><span id="zru">Тебе не нужно мне звонить. (Я сам позвоню. Наверное.)</span></div></div>
+      <div class="ex"><button class="say" id="zsay" data-say="Du brauchst mich nicht anzurufen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" id="zde" lang="de">Du brauchst mich nicht anzurufen.</b><span id="zru">Тебе не&nbsp;нужно мне звонить. (Я&nbsp;сам позвоню. Наверное.)</span></div></div>
     </div>
   </div>
 </section>
@@ -817,23 +761,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- TODO -->
 <section id="todo">
   <div class="wrap">
-    <h2 class="tt"><span class="hl t">Зачеркни</span> список дел на субботу</h2>
-    <p class="lede rv">Нажми на пункт. Он зачеркнётся, а внизу появится фраза, почему его можно не делать. Последний пункт не трогай. Он святой.</p>
+    <h2 class="tt"><span class="hl t">Зачеркни</span> список дел на&nbsp;субботу</h2>
+    <p class="lede rv">Нажми на&nbsp;пункт. Он&nbsp;зачеркнётся, а&nbsp;внизу появится фраза, почему его можно не&nbsp;делать. Последний пункт не&nbsp;трогай. Он&nbsp;святой.</p>
     <div class="todo rv" id="tdl">
       <div class="todo-h"><h3><svg class="ic"><use href="#i-list"/></svg><span lang="de">Samstag</span></h3><span class="cnt">Дел осталось:<b id="tdn">6</b></span></div>
       <ol>
         <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Wecker stellen</span><small>поставить будильник</small></span><svg class="ic ti"><use href="#i-alarm"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche keinen Wecker zu stellen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche keinen Wecker zu stellen.</b></div><span class="eqm" lang="de">= Ich muss keinen Wecker stellen.</span><span class="r">Мне не нужно ставить будильник.</span></div></div></div></li>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche keinen Wecker zu stellen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche keinen Wecker zu&nbsp;stellen.</b></div><span class="eqm" lang="de">= Ich muss keinen Wecker stellen.</span><span class="r">Мне не&nbsp;нужно ставить будильник.</span></div></div></div></li>
         <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Früh aufstehen</span><small>рано встать</small></span><svg class="ic ti"><use href="#i-bed"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nicht früh aufzustehen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nicht früh aufzustehen.</b></div><span class="eqm" lang="de">= Ich muss nicht früh aufstehen.</span><span class="r">Мне не нужно рано вставать.</span></div></div></div></li>
-        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">E-Mails beantworten</span><small>ответить на письма</small></span><svg class="ic ti"><use href="#i-mail"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche keine E-Mails zu beantworten." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche keine E-Mails zu beantworten.</b></div><span class="eqm" lang="de">= Ich muss keine E-Mails beantworten.</span><span class="r">Мне не нужно отвечать на письма. (Начальник тоже спит. Надеюсь.)</span></div></div></div></li>
-        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Ins Büro fahren</span><small>поехать в офис</small></span><svg class="ic ti"><use href="#i-bag"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nicht ins Büro zu fahren." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nicht ins Büro zu fahren.</b></div><span class="eqm" lang="de">= Ich muss nicht ins Büro fahren.</span><span class="r">Мне не нужно ехать в офис.</span></div></div></div></li>
-        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Einkaufen</span><small>сходить за продуктами</small></span><svg class="ic ti"><use href="#i-cart"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche erst am Montag einzukaufen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche erst am Montag einzukaufen.</b></div><span class="eqm" lang="de">= Ich muss erst am Montag einkaufen.</span><span class="r">За продуктами мне только в понедельник. (Холодильник держится.)</span></div></div></div></li>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nicht früh aufzustehen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nicht früh aufzustehen.</b></div><span class="eqm" lang="de">= Ich muss nicht früh aufstehen.</span><span class="r">Мне не&nbsp;нужно рано вставать.</span></div></div></div></li>
+        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">E-Mails beantworten</span><small>ответить на&nbsp;письма</small></span><svg class="ic ti"><use href="#i-mail"/></svg></button>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche keine E-Mails zu beantworten." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche keine E-Mails zu&nbsp;beantworten.</b></div><span class="eqm" lang="de">= Ich muss keine E-Mails beantworten.</span><span class="r">Мне не&nbsp;нужно отвечать на&nbsp;письма. (Начальник тоже спит. Надеюсь.)</span></div></div></div></li>
+        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Ins Büro fahren</span><small>поехать в&nbsp;офис</small></span><svg class="ic ti"><use href="#i-bag"/></svg></button>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nicht ins Büro zu fahren." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nicht ins Büro zu&nbsp;fahren.</b></div><span class="eqm" lang="de">= Ich muss nicht ins Büro fahren.</span><span class="r">Мне не&nbsp;нужно ехать в&nbsp;офис.</span></div></div></div></li>
+        <li class="td"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Einkaufen</span><small>сходить за&nbsp;продуктами</small></span><svg class="ic ti"><use href="#i-cart"/></svg></button>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche erst am Montag einzukaufen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche erst am&nbsp;Montag einzukaufen.</b></div><span class="eqm" lang="de">= Ich muss erst am&nbsp;Montag einkaufen.</span><span class="r">За&nbsp;продуктами мне только в&nbsp;понедельник. (Холодильник держится.)</span></div></div></div></li>
         <li class="td keep"><button type="button" aria-expanded="false"><span class="box"><svg class="ic"><use href="#i-check"/></svg></span><span><span class="tdt" lang="de">Pizza bestellen</span><small>заказать пиццу</small></span><svg class="ic ti"><use href="#i-pizza"/></svg></button>
-          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nur Pizza zu bestellen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nur Pizza zu bestellen.</b></div><span class="eqm" lang="de">= Ich muss nur Pizza bestellen.</span><span class="r">Мне нужно только заказать пиццу. Это и есть план.</span></div></div></div></li>
+          <div class="tx"><div><div class="inner"><div class="ln"><span class="say" role="button" tabindex="0" data-say="Ich brauche nur Pizza zu bestellen." aria-label="Послушать"><svg><use href="#spk"/></svg></span><b class="de" lang="de">Ich brauche nur Pizza zu&nbsp;bestellen.</b></div><span class="eqm" lang="de">= Ich muss nur Pizza bestellen.</span><span class="r">Мне нужно только заказать пиццу. Это и&nbsp;есть план.</span></div></div></div></li>
       </ol>
       <div class="alldone"><svg class="ic"><use href="#i-moon"/></svg>Выходной активирован. Осталось одно дело. Святое.</div>
     </div>
@@ -843,45 +787,45 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- TRAP -->
 <section id="trap">
   <div class="wrap">
-    <h2 class="tt">Подстава, на которой падают все: <span class="hl" lang="de">musst nicht</span> и <span class="hl t" lang="de">darfst nicht</span></h2>
-    <p class="lede rv">В русском “не должен” бывает и “можно не”, и “нельзя”. В немецком это два разных глагола. Перепутаешь, и тебя не пустят на вечеринку.</p>
+    <h2 class="tt">Подстава, на&nbsp;которой падают все: <span class="hl" lang="de">musst nicht</span> и <span class="hl t" lang="de">darfst nicht</span></h2>
+    <p class="lede rv">В&nbsp;русском “не&nbsp;должен” бывает и&nbsp;“можно не”, и&nbsp;“нельзя”. В&nbsp;немецком это два разных глагола. Перепутаешь, и&nbsp;тебя не&nbsp;пустят на&nbsp;вечеринку.</p>
     <div class="duo">
       <div class="orb ok rv">
         <div class="oi"><svg class="ic"><use href="#i-sofa"/></svg></div>
         <h3 lang="de">musst nicht</h3>
         <span class="mean">можно не</span>
-        <div class="ex"><button class="say" data-say="Du musst nicht kommen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du musst nicht kommen.</b><span>Можешь не приходить. Никто не заставляет.</span></div></div>
-        <p class="alt" lang="de" style="margin-top:14px">= Du brauchst nicht zu kommen.</p>
+        <div class="ex"><button class="say" data-say="Du musst nicht kommen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du musst nicht kommen.</b><span>Можешь не&nbsp;приходить. Никто не&nbsp;заставляет.</span></div></div>
+        <p class="alt" lang="de" style="margin-top:14px">= Du brauchst nicht zu&nbsp;kommen.</p>
       </div>
       <div class="ne" aria-label="не равно">≠</div>
       <div class="orb no rv">
         <div class="oi"><svg class="ic"><use href="#i-ban"/></svg></div>
         <h3 lang="de">darfst nicht</h3>
         <span class="mean">нельзя</span>
-        <div class="ex"><button class="say" data-say="Du darfst nicht kommen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du darfst nicht kommen.</b><span>Тебе нельзя приходить. Охрана в курсе.</span></div></div>
-        <p class="alt" style="margin-top:14px;background:var(--cream);color:var(--terra-d)">запрет живёт только в dürfen</p>
+        <div class="ex"><button class="say" data-say="Du darfst nicht kommen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du darfst nicht kommen.</b><span>Тебе нельзя приходить. Охрана в&nbsp;курсе.</span></div></div>
+        <p class="alt" style="margin-top:14px;background:var(--cream);color:var(--terra-d)">запрет живёт только в&nbsp;dürfen</p>
       </div>
     </div>
     <div class="two">
       <div class="card rv">
-        <h3 class="h4"><svg class="ic"><use href="#i-coffee"/></svg>brauchen без zu</h3>
+        <h3 class="h4"><svg class="ic"><use href="#i-coffee"/></svg>brauchen без&nbsp;zu</h3>
         <div class="ex"><button class="say" data-say="Ich brauche einen Kaffee." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Ich brauche einen Kaffee.</b><span>Мне нужен кофе. (Срочно.)</span></div></div>
-        <p>Тут brauchen обычный глагол. Нужна вещь. Вещь стоит в Akkusativ, zu не нужен.</p>
+        <p>Тут brauchen обычный глагол. Нужна вещь. Вещь стоит в&nbsp;Akkusativ, zu&nbsp;не&nbsp;нужен.</p>
       </div>
       <div class="card rv">
-        <h3 class="h4"><svg class="ic"><use href="#i-alert"/></svg>Нужно сделать? müssen.</h3>
+        <h3 class="h4"><svg class="ic"><use href="#i-alert"/></svg>Нужно сделать? Тогда&nbsp;müssen</h3>
         <div class="wr" lang="de">
-          <div class="bad"><svg class="ic"><use href="#i-x"/></svg><span class="de">Ich brauche zu arbeiten.</span></div>
+          <div class="bad"><svg class="ic"><use href="#i-x"/></svg><span class="de">Ich brauche zu&nbsp;arbeiten.</span></div>
           <div class="good"><svg class="ic"><use href="#i-check"/></svg><span class="de">Ich muss arbeiten.</span></div>
         </div>
-        <p>Обязанность без пропуска всегда через müssen. Brauchen в этот момент лежит на диване.</p>
+        <p>Обязанность без&nbsp;пропуска всегда через müssen. Brauchen в&nbsp;этот момент лежит на&nbsp;диване.</p>
       </div>
     </div>
 
     <div class="flow rv" id="flowB" data-flow='[{"t":"Тебе не нужно ждать.","hit":0,"a":"Du brauchst nicht zu warten."},{"t":"Тебе нужно только спросить.","hit":0,"a":"Du brauchst nur zu fragen."},{"t":"Здесь нельзя курить.","hit":1,"a":"Hier darf man nicht rauchen.","akk":1},{"t":"Мне нужен отпуск.","hit":2,"a":"Ich brauche Urlaub."},{"t":"Мне нужно работать.","hit":3,"a":"Ich muss arbeiten."},{"t":"Нам вставать только в десять.","hit":0,"a":"Wir brauchen erst um zehn aufzustehen."}]'>
       <h3><svg class="ic"><use href="#i-search"/></svg>Детектор: какой глагол брать</h3>
-      <div class="fchip"><span class="fq">Тебе не нужно ждать.</span><span class="fa" lang="de"></span></div>
-      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-sofa"/></svg>Смысл “не нужно”, “только” или “не раньше”?</div><div class="fy"><em>да <svg class="ic"><use href="#i-arrow-right"/></svg></em><span class="res" lang="de">brauchen … zu</span></div></div>
+      <div class="fchip"><span class="fq">Тебе не&nbsp;нужно ждать.</span><span class="fa" lang="de"></span></div>
+      <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-sofa"/></svg>Смысл “не&nbsp;нужно”, “только” или “не&nbsp;раньше”?</div><div class="fy"><em>да <svg class="ic"><use href="#i-arrow-right"/></svg></em><span class="res" lang="de">brauchen … zu</span></div></div>
       <div class="fno">нет</div>
       <div class="fn"><div class="fqq"><svg class="ic"><use href="#i-ban"/></svg>Смысл “нельзя”?</div><div class="fy"><em>да <svg class="ic"><use href="#i-arrow-right"/></svg></em><span class="res akk" lang="de">nicht dürfen</span></div></div>
       <div class="fno">нет</div>
@@ -895,26 +839,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- BOSS -->
 <section id="boss">
   <div class="wrap">
-    <h2 class="tt"><span class="hl h">Босс-уровень</span> для тех, кто дошёл</h2>
+    <h2 class="tt"><span class="hl h">Босс-уровень</span> для&nbsp;тех, кто дошёл</h2>
     <div class="boss">
       <div class="card rv">
         <div class="bi" style="background:var(--sage-l)"><svg class="ic"><use href="#i-history"/></svg></div>
         <h3 class="h4">Прошедшее время</h3>
-        <div class="ex"><button class="say" data-say="Ich brauchte nicht zu warten." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Ich brauchte nicht zu warten.</b><span>Мне не пришлось ждать. (В другой жизни.)</span></div></div>
-        <p>В Perfekt хитрость. Если рядом инфинитив, brauchen не превращается в gebraucht. Остаётся brauchen.</p>
-        <div class="ex"><button class="say" data-say="Sie hätten nicht zu warten brauchen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Sie hätten nicht zu warten brauchen.</b><span>Вам не нужно было ждать. (Фраза техника. Теперь ты её понимаешь.)</span></div></div>
+        <div class="ex"><button class="say" data-say="Ich brauchte nicht zu warten." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Ich brauchte nicht zu&nbsp;warten.</b><span>Мне не&nbsp;пришлось ждать. (В&nbsp;другой жизни.)</span></div></div>
+        <p>В&nbsp;Perfekt хитрость. Если рядом инфинитив, brauchen не&nbsp;превращается в&nbsp;gebraucht. Остаётся brauchen.</p>
+        <div class="ex"><button class="say" data-say="Sie hätten nicht zu warten brauchen." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Sie hätten nicht zu&nbsp;warten brauchen.</b><span>Вам не&nbsp;нужно было ждать. (Фраза техника. Теперь ты&nbsp;её понимаешь.)</span></div></div>
       </div>
       <div class="card rv">
         <div class="bi" style="background:var(--honey-l)"><svg class="ic"><use href="#i-chat"/></svg></div>
-        <h3 class="h4">В разговоре zu теряется</h3>
-        <div class="ex"><button class="say" data-say="Du brauchst nicht warten." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst nicht warten.</b><span>Так говорят на кухне и в чатах. Слышать будешь постоянно.</span></div></div>
-        <p>На экзамене и в письме zu оставляй. Проверяющий не на диване.</p>
+        <h3 class="h4">В&nbsp;разговоре zu&nbsp;теряется</h3>
+        <div class="ex"><button class="say" data-say="Du brauchst nicht warten." aria-label="Послушать"><svg><use href="#spk"/></svg></button><div><b class="de" lang="de">Du brauchst nicht warten.</b><span>Так говорят на&nbsp;кухне и&nbsp;в&nbsp;чатах. Слышать будешь постоянно.</span></div></div>
+        <p>На&nbsp;экзамене и&nbsp;в&nbsp;письме zu&nbsp;оставляй. Проверяющий не&nbsp;на&nbsp;диване.</p>
       </div>
       <div class="card rv">
         <div class="bi" style="background:var(--terra-l)"><svg class="ic"><use href="#i-brain"/></svg></div>
         <h3 class="h4">Запоминалка</h3>
-        <p class="motto" lang="de">Wer brauchen ohne zu gebraucht, braucht brauchen gar nicht zu gebrauchen.</p>
-        <p>Кто использует brauchen без zu, тому brauchen вообще не нужно использовать. Немецкая школьная присказка. Объясняет сама себя.</p>
+        <p class="motto" lang="de">Wer brauchen ohne zu&nbsp;gebraucht, braucht brauchen gar nicht zu&nbsp;gebrauchen.</p>
+        <p>Кто использует brauchen без&nbsp;zu, тому brauchen вообще не&nbsp;нужно использовать. Немецкая школьная присказка. Объясняет сама себя.</p>
         <button class="say" data-say="Wer brauchen ohne zu gebraucht, braucht brauchen gar nicht zu gebrauchen." aria-label="Послушать присказку" style="margin-top:12px"><svg><use href="#spk"/></svg></button>
       </div>
     </div>
@@ -924,8 +868,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- VIDEO -->
 <section id="video">
   <div class="wrap">
-    <h2 class="tt">То же самое <span class="hl">на видео</span>, если удобнее ушами</h2>
-    <p class="lede rv">Разбор той же темы на YouTube. Включается только по нажатию.</p>
+    <h2 class="tt">То же&nbsp;самое <span class="hl">на&nbsp;видео</span>, если удобнее ушами</h2>
+    <p class="lede rv">Разбор той же&nbsp;темы на&nbsp;YouTube. Включается только по&nbsp;нажатию.</p>
     <button class="yt rv" type="button" id="yt" data-id="zZA1ZEQ0_dw" aria-label="Включить видео про brauchen и müssen">
       <span class="ring" style="width:70%;aspect-ratio:1;left:-20%;top:-40%"></span>
       <span class="ring" style="width:40%;aspect-ratio:1;right:-10%;bottom:-30%"></span>
@@ -938,7 +882,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <!-- QUIZ -->
 <section id="quiz">
   <div class="wrap">
-    <h2 class="tt"><span class="hl t">Шесть вопросов</span> на проверку</h2>
+    <h2 class="tt"><span class="hl t">Шесть вопросов</span> на&nbsp;проверку</h2>
     <div class="quiz rv" id="qz" aria-live="polite"></div>
   </div>
 </section>
@@ -950,15 +894,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="cheat stg">
       <div class="ch"><span class="ci" style="background:var(--terra-l)"><svg class="ic"><use href="#i-blocks"/></svg></span><b>Формула</b><span lang="de">brauchen + <i>nicht · kein · nur · erst</i> + zu + Infinitiv</span></div>
       <div class="ch"><span class="ci" style="background:var(--sage-l)"><svg class="ic"><use href="#i-switch"/></svg></span><b>Равенство</b><span><b lang="de">brauchst nicht zu</b> = <b lang="de">musst nicht</b> = можно не</span></div>
-      <div class="ch"><span class="ci" style="background:var(--honey-l)"><svg class="ic"><use href="#i-nur"/></svg></span><b>nur</b><span lang="de">Du brauchst nur zu fragen. = Du musst nur fragen.</span></div>
-      <div class="ch"><span class="ci" style="background:var(--sage-l)"><svg class="ic"><use href="#i-hourglass"/></svg></span><b>erst</b><span><b lang="de">erst um zehn</b> → не раньше десяти</span></div>
-      <div class="ch"><span class="ci" style="background:var(--terra-l)"><svg class="ic"><use href="#i-phone"/></svg></span><b>Приставка</b><span>zu внутрь: <i lang="de">anzurufen · auszufüllen · aufzustehen</i></span></div>
+      <div class="ch"><span class="ci" style="background:var(--honey-l)"><svg class="ic"><use href="#i-nur"/></svg></span><b>nur</b><span lang="de">Du brauchst nur zu&nbsp;fragen. = Du musst nur fragen.</span></div>
+      <div class="ch"><span class="ci" style="background:var(--sage-l)"><svg class="ic"><use href="#i-hourglass"/></svg></span><b>erst</b><span><b lang="de">erst um&nbsp;zehn</b> → не&nbsp;раньше десяти</span></div>
+      <div class="ch"><span class="ci" style="background:var(--terra-l)"><svg class="ic"><use href="#i-phone"/></svg></span><b>Приставка</b><span>zu&nbsp;внутрь: <i lang="de">anzurufen · auszufüllen · aufzustehen</i></span></div>
       <div class="ch"><span class="ci" style="background:var(--honey-l)"><svg class="ic"><use href="#i-ban"/></svg></span><b>Подстава</b><span><b lang="de">musst nicht</b> → можно не. <b lang="de">darfst nicht</b> → нельзя</span></div>
-      <div class="ch"><span class="ci" style="background:var(--sage-l)"><svg class="ic"><use href="#i-bag"/></svg></span><b>Без пропуска</b><span lang="de">Ich muss arbeiten. <i>Ich brauche zu arbeiten</i> ✗</span></div>
-      <div class="ch"><span class="ci" style="background:var(--terra-l)"><svg class="ic"><use href="#i-arrow-right"/></svg></span><b>Придаточное</b><span lang="de">…, weil ich nicht zu arbeiten <i>brauche</i>.</span></div>
-      <div class="ch"><span class="ci" style="background:var(--honey-l)"><svg class="ic"><use href="#i-history"/></svg></span><b>Прошедшее</b><span lang="de">Ich brauchte nicht zu warten. Sie hätten nicht zu warten <i>brauchen</i>.</span></div>
+      <div class="ch"><span class="ci" style="background:var(--sage-l)"><svg class="ic"><use href="#i-bag"/></svg></span><b>Без&nbsp;пропуска</b><span lang="de">Ich muss arbeiten. <i>Ich brauche zu&nbsp;arbeiten</i> ✗</span></div>
+      <div class="ch"><span class="ci" style="background:var(--terra-l)"><svg class="ic"><use href="#i-arrow-right"/></svg></span><b>Придаточное</b><span lang="de">…, weil ich nicht zu&nbsp;arbeiten <i>brauche</i>.</span></div>
+      <div class="ch"><span class="ci" style="background:var(--honey-l)"><svg class="ic"><use href="#i-history"/></svg></span><b>Прошедшее</b><span lang="de">Ich brauchte nicht zu&nbsp;warten. Sie hätten nicht zu&nbsp;warten <i>brauchen</i>.</span></div>
     </div>
-    <p class="aph rv">Обязанность живёт в müssen. Свобода в brauchen nicht zu. Выходной в обоих.</p>
+    <p class="aph rv">Обязанность живёт в&nbsp;müssen. Свобода в&nbsp;brauchen nicht zu. Выходной в&nbsp;обоих.</p>
   </div>
 </section>
 
@@ -967,9 +911,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   <div class="wrap">
     <div class="panel rv">
       <div class="moon"><svg class="ic"><use href="#i-moon"/></svg></div>
-      <h2 class="tt">brauchen ты понял, <span class="hl">будильник можно выключить</span></h2>
-      <p>Вернись через три дня и пройди тест ещё раз. Повторение держит дольше, чем новая тема.</p>
-      <div class="cta-row"><a class="btn cream big" href="#quiz"><svg class="ic"><use href="#i-repeat"/></svg>К тесту</a><a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"/></svg>Маршрут</a></div>
+      <h2 class="tt">brauchen ты&nbsp;понял, <span class="hl">будильник можно выключить</span></h2>
+      <p>Вернись через три дня и&nbsp;пройди тест ещё раз. Повторение держит дольше, чем новая тема.</p>
+      <div class="cta-row"><a class="btn cream big" href="#quiz"><svg class="ic"><use href="#i-repeat"/></svg>К&nbsp;тесту</a><a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"/></svg>Маршрут</a></div>
     </div>
   </div>
 </section>
@@ -977,7 +921,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 </main>
 
-<footer><div class="wrap"><span>Stellas · немецкий без воды</span><span>Гайд: brauchen + zu · 2026</span></div></footer>
+<footer><div class="wrap"><span>Stellas · немецкий без&nbsp;воды</span><span>Гайд: brauchen + zu · 2026</span></div></footer>
 
 <script>
 function guideInit(){
