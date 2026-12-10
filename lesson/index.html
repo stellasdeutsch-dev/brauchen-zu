@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="brauchen nicht zu, müssen nicht, nur, erst, kein: как сказать по-немецки, что делать не обязательно. Интерактивный гайд Stellas, уровень B1.">
-<meta property="og:title" content="Brauchen + zu или müssen: как сказать “не обязательно”">
+<meta property="og:title" content="Brauchen + zu или müssen: как сказать “не обязательно” · Stellas">
 <meta property="og:description" content="brauchen nicht zu, müssen nicht, nur, erst, kein: как сказать по-немецки, что делать не обязательно. Интерактивный гайд Stellas, уровень B1.">
 <meta name="theme-color" content="#F2EADC">
 <link rel="icon" href="../media/logo.webp">
@@ -575,8 +575,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="#top"><img src="../media/logo.webp" alt="" width="32" height="32">stellas</a>
-    
-    <a class="pill" href="#quiz"><svg class="ic"><use href="#i-trophy"/></svg>Тест</a>
+        <a class="pill" href="#quiz"><svg class="ic"><use href="#i-trophy"/></svg>Тест</a>
   </div>
   <div class="prog" id="prog"></div>
 </header>
@@ -598,8 +597,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         </div>
         <div class="cta-row">
           <a class="btn" href="#core">Начать разбор <svg class="ic"><use href="#i-arrow-down"/></svg></a>
-          
-          <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"/></svg>Маршрут</a>
+                    <a class="btn ghost" href="#route"><svg class="ic"><use href="#i-route"/></svg>Маршрут</a>
         </div>
       </div>
       <div>
@@ -977,7 +975,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </section>
 
 
-
 </main>
 
 <footer><div class="wrap"><span>Stellas · немецкий без воды</span><span>Гайд: brauchen + zu · 2026</span></div></footer>
@@ -986,7 +983,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 function guideInit(){
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var G = window.gsap && window.ScrollTrigger ? window.gsap : null;
-  var AD = !!document.getElementById('platform');
   if(G){ try{ G.registerPlugin(ScrollTrigger); window.SplitText && G.registerPlugin(SplitText); window.MotionPathPlugin && G.registerPlugin(MotionPathPlugin); }catch(e){ G = null; } }
   if(G){ document.documentElement.classList.add('gs'); ScrollTrigger.config({ignoreMobileResize:true}); }
   var MP = G && window.MotionPathPlugin, ST = G && window.SplitText;
@@ -1225,7 +1221,7 @@ function guideInit(){
   function done(){
     var s = res.filter(Boolean).length;
     var msg = s === 6 ? 'Шесть из шести. Можешь выключать будильник.' : s >= 4 ? 'Почти. Перечитай подставу с darfst nicht. Там все и падают.' : 'Нормально. Пролистай шпаргалку и попробуй ещё раз. Тебе нужно только начать.';
-    var link = AD ? '<a class="btn ghost" style="color:#FBF6EE;box-shadow:inset 0 0 0 1.5px #FBF6EE" href="#platform">Ещё 339 тем</a>' : '<a class="btn ghost" style="color:#FBF6EE;box-shadow:inset 0 0 0 1.5px #FBF6EE" href="#cheat">Шпаргалка</a>';
+    var link = '<a class="btn ghost" style="color:#FBF6EE;box-shadow:inset 0 0 0 1.5px #FBF6EE" href="#cheat">Шпаргалка</a>';
     qz.innerHTML = bar() + '<div class="qres"><div class="score">' + s + '/6 <svg class="ic"><use href="#i-trophy"/></svg></div><p class="qq" style="margin-top:8px">' + msg + '</p>' +
       '<div class="cta-row"><button type="button" class="btn cream" id="again"><svg class="ic"><use href="#i-repeat"/></svg>Ещё раз</button>' + link + '</div></div>';
     $('#again').onclick = function(){ qi = 0; res = []; drawQ(); };
